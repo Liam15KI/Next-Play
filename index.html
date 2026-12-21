@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#070912">
   <meta name="description" content="NEXT PLAY – drei originale Browser-Spiele: Supercar Empire, Racing Simulator und Football Stars.">
-  <title>NEXT PLAY 09</title>
+  <title>NEXT PLAY 08</title>
   <style>
     :root{--bg:#070912;--panel:#10131e;--text:#f6f8ff;--muted:#9aa2b4;--blue:#1684ff;--line:rgba(255,255,255,.08)}
     *{box-sizing:border-box}
@@ -34,7 +34,7 @@
     .detail-hero{position:relative;aspect-ratio:2.1/1;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.09);box-shadow:0 30px 80px rgba(0,0,0,.32)}.detail-hero svg{width:100%;height:100%;display:block}.detail-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,7,13,.82),transparent 65%)}.detail-overlay{position:absolute;z-index:2;left:36px;bottom:32px;max-width:520px}.detail-overlay h1{font-size:48px;margin:8px 0}.detail-overlay p{color:#b6bfce;margin:0}.detail-status{display:inline-block;padding:7px 10px;border:1px solid rgba(255,255,255,.12);border-radius:99px;background:rgba(8,11,18,.7);font-size:10px;text-transform:uppercase}
     .detail-panel{display:grid;grid-template-columns:1fr 280px;gap:28px;margin-top:26px}.detail-description h2{font-size:22px;margin:0 0 10px}.detail-description p{color:#9da6b8;line-height:1.7}.play-card{height:max-content;border:1px solid var(--line);background:#10131e;border-radius:16px;padding:18px}.play-card button{width:100%;height:54px;border:0;border-radius:11px;background:linear-gradient(135deg,#1685ff,#4bb9ff);color:#fff;font-weight:800;cursor:pointer}.play-meta{display:flex;justify-content:space-between;margin:14px 2px 0;color:#7f8899;font-size:11px}
     .modal{position:fixed;z-index:100;inset:0;display:grid;place-items:center;padding:20px;background:rgba(3,5,10,.78);backdrop-filter:blur(12px)}.modal[hidden]{display:none}.dialog{width:min(440px,100%);border:1px solid rgba(255,255,255,.11);border-radius:18px;background:#111521;padding:24px;text-align:center;box-shadow:0 30px 100px rgba(0,0,0,.55)}.dialog h2{margin:6px 0 8px}.dialog p{color:#929bad;font-size:13px}.language-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.language-option{height:82px;border:1px solid var(--line);border-radius:12px;background:#171b28;color:#fff;cursor:pointer;font-weight:800}.language-option:hover{border-color:#378eff;background:#18253b}.language-option span{display:block;font-size:25px;margin-bottom:5px}.modal-close{margin-top:14px;border:0;background:none;color:#7f8899;cursor:pointer}.gear{width:74px;height:74px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#1c73cc,#55bfff);font-size:34px}
-    .game-screen{max-width:1180px;margin:0 auto;padding:24px 28px 56px}.game-toolbar{display:flex;align-items:center;gap:10px;margin-bottom:12px}.game-toolbar h2{font-size:16px;margin:0 auto 0 0}.game-toolbar button{min-height:40px;padding:0 13px;border:1px solid var(--line);border-radius:10px;background:#121624;color:#eaf1ff;cursor:pointer}.game-canvas-wrap{position:relative;overflow:hidden;border:1px solid rgba(90,160,255,.24);border-radius:16px;background:#080d15;box-shadow:0 25px 60px rgba(0,0,0,.35);touch-action:none}.game-canvas{display:block;width:100%;height:auto;max-height:68vh;aspect-ratio:16/9;object-fit:contain;background:#101820}.drive-hud{position:absolute;left:16px;bottom:15px;width:144px;padding:10px 12px;border:1px solid rgba(255,255,255,.13);border-radius:12px;background:rgba(7,11,19,.78);box-shadow:0 8px 24px rgba(0,0,0,.3);pointer-events:none;backdrop-filter:blur(8px)}.drive-hud[hidden]{display:none}.empire-tools{position:absolute;right:14px;top:14px;z-index:8;display:flex;flex-direction:column;align-items:flex-end;gap:8px}.empire-tools[hidden]{display:none}.empire-tools button{border:1px solid rgba(255,255,255,.2);border-radius:10px;background:rgba(7,12,22,.88);color:#fff;padding:11px 14px;font-weight:800;letter-spacing:.5px;cursor:pointer}.empire-nearby{max-width:250px;padding:10px 12px;border-radius:10px;background:rgba(7,12,22,.9);border:1px solid rgba(83,166,255,.55);font-size:12px;color:#eaf3ff}.world-map-panel{position:absolute;z-index:12;right:14px;top:62px;width:min(330px,calc(100% - 28px));padding:14px;border:1px solid rgba(106,174,255,.35);border-radius:14px;background:rgba(8,13,24,.97);box-shadow:0 18px 50px rgba(0,0,0,.5)}.world-map-panel[hidden]{display:none}.world-map-head{display:flex;align-items:center;justify-content:space-between;color:#8dc5ff;font-size:12px;letter-spacing:1px}.world-map-head button{border:0;background:#1a2639;color:white;border-radius:7px;padding:6px 9px}.world-map-road{position:relative;height:235px;margin:12px 0;background:linear-gradient(90deg,transparent 47%,#394454 47%,#394454 53%,transparent 53%),linear-gradient(0deg,rgba(37,76,62,.45),rgba(22,42,38,.45));border:1px solid rgba(255,255,255,.08);border-radius:10px;overflow:hidden}.map-route-line{position:absolute;left:49%;top:12%;height:76%;border-left:2px dashed #7dbdff}.map-point{position:absolute;display:flex;align-items:center;gap:6px;font-size:10px;color:#e8f2ff}.map-point i{font-style:normal;width:27px;height:27px;display:grid;place-items:center;border-radius:50%;background:#162b47;border:1px solid #6eb6ff;font-size:14px}.map-point.own{left:7%;top:8%}.map-point.auction{right:4%;top:34%}.map-point.dealer{left:5%;top:59%}.map-point.track{right:4%;top:83%}.world-map-panel p{font-size:11px;color:#aab8ca;margin:4px 2px 0}.drive-hud-speed{display:flex;align-items:baseline;gap:7px}.drive-hud-speed strong{font-size:27px;line-height:1;font-variant-numeric:tabular-nums}.drive-hud-speed small{font-size:9px;letter-spacing:1px;color:#a9b5c8}.drive-hud-label{margin-top:7px;color:#82bfff;font-size:9px;font-weight:800;letter-spacing:1.3px}.drive-hud-meter{height:4px;margin-top:5px;border-radius:9px;background:#242d3b;overflow:hidden}.drive-hud-meter span{display:block;width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,#1886ff,#68d2ff);transition:width .12s linear}.game-message,.game-menu{position:absolute;inset:0;display:grid;place-items:center;background:rgba(5,8,15,.68);text-align:center;padding:20px}.game-message[hidden],.game-menu[hidden]{display:none}.game-message-card,.game-menu-card{width:min(580px,100%);max-height:100%;overflow:auto;padding:24px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(12,16,27,.97);box-shadow:0 24px 80px rgba(0,0,0,.45)}.game-message-card h2,.game-menu-card h2{margin:0 0 8px}.game-message-card p,.game-menu-card p{color:#aab3c4;line-height:1.55}.game-message-card button,.menu-action{border:0;border-radius:10px;background:#1684ff;color:white;padding:12px 20px;font-weight:800;cursor:pointer}.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}.menu-action{border:1px solid rgba(255,255,255,.1);background:#172238;text-align:left;min-height:64px}.menu-action:hover{background:#1b3c68}.menu-action:disabled{opacity:.52;cursor:not-allowed;background:#121824}.menu-stats{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:12px 0;color:#aeb8ca;font-size:12px}.menu-stats span{padding:7px 10px;border:1px solid var(--line);border-radius:99px;background:#111927}.squad-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:14px;text-align:left}.squad-player{padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#111927;color:#dce4f2;font-size:12px}.squad-player small{display:inline-block;min-width:27px;color:#75b9ff;margin-right:6px}.game-status{display:flex;justify-content:space-between;gap:12px;margin:10px 2px;color:#aab3c4;font-size:13px}.touch-controls{display:none;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 0;padding:9px;border:1px solid rgba(100,160,255,.16);border-radius:16px;background:rgba(9,14,24,.96);user-select:none;-webkit-user-select:none;position:relative;z-index:5}.touch-pad{display:grid;grid-template-columns:repeat(3,52px);grid-template-rows:repeat(2,48px);gap:5px}.touch-pad button,.touch-action{border:1px solid rgba(255,255,255,.15);border-radius:12px;background:#151b2a;color:#fff;font-size:19px;touch-action:none;user-select:none;-webkit-user-select:none}.touch-pad [data-key="up"]{grid-column:2}.touch-pad [data-key="left"]{grid-column:1;grid-row:2}.touch-pad [data-key="down"]{grid-column:2;grid-row:2}.touch-pad [data-key="right"]{grid-column:3;grid-row:2}.touch-actions{display:flex;gap:9px;flex-wrap:wrap;justify-content:flex-end;min-width:0}.touch-action{min-width:72px;height:58px;padding:0 10px;font-size:12px;font-weight:800}.touch-action[data-action="gas"]{background:#126b4a}.touch-action[data-action="brake"]{background:#8c303c}.touch-action[data-action="nitro"]{background:#1767bd}.touch-controls.driving-controls [data-key="up"],.touch-controls.driving-controls [data-key="down"]{visibility:hidden;pointer-events:none}.game-help{font-size:12px;color:#7f899b;margin:10px 2px 0}
+    .game-screen{max-width:1180px;margin:0 auto;padding:24px 28px 56px}.game-toolbar{display:flex;align-items:center;gap:10px;margin-bottom:12px}.game-toolbar h2{font-size:16px;margin:0 auto 0 0}.game-toolbar button{min-height:40px;padding:0 13px;border:1px solid var(--line);border-radius:10px;background:#121624;color:#eaf1ff;cursor:pointer}.game-canvas-wrap{position:relative;overflow:hidden;border:1px solid rgba(90,160,255,.24);border-radius:16px;background:#080d15;box-shadow:0 25px 60px rgba(0,0,0,.35);touch-action:none}.game-canvas{display:block;width:100%;height:auto;max-height:68vh;aspect-ratio:16/9;object-fit:contain;background:#101820}.drive-hud{position:absolute;left:16px;bottom:15px;width:144px;padding:10px 12px;border:1px solid rgba(255,255,255,.13);border-radius:12px;background:rgba(7,11,19,.78);box-shadow:0 8px 24px rgba(0,0,0,.3);pointer-events:none;backdrop-filter:blur(8px)}.drive-hud[hidden]{display:none}.drive-hud-speed{display:flex;align-items:baseline;gap:7px}.drive-hud-speed strong{font-size:27px;line-height:1;font-variant-numeric:tabular-nums}.drive-hud-speed small{font-size:9px;letter-spacing:1px;color:#a9b5c8}.drive-hud-label{margin-top:7px;color:#82bfff;font-size:9px;font-weight:800;letter-spacing:1.3px}.drive-hud-meter{height:4px;margin-top:5px;border-radius:9px;background:#242d3b;overflow:hidden}.drive-hud-meter span{display:block;width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,#1886ff,#68d2ff);transition:width .12s linear}.game-message,.game-menu{position:absolute;inset:0;display:grid;place-items:center;background:rgba(5,8,15,.68);text-align:center;padding:20px}.game-message[hidden],.game-menu[hidden]{display:none}.game-message-card,.game-menu-card{width:min(580px,100%);max-height:100%;overflow:auto;padding:24px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(12,16,27,.97);box-shadow:0 24px 80px rgba(0,0,0,.45)}.game-message-card h2,.game-menu-card h2{margin:0 0 8px}.game-message-card p,.game-menu-card p{color:#aab3c4;line-height:1.55}.game-message-card button,.menu-action{border:0;border-radius:10px;background:#1684ff;color:white;padding:12px 20px;font-weight:800;cursor:pointer}.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}.menu-action{border:1px solid rgba(255,255,255,.1);background:#172238;text-align:left;min-height:64px}.menu-action:hover{background:#1b3c68}.menu-action:disabled{opacity:.52;cursor:not-allowed;background:#121824}.menu-stats{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:12px 0;color:#aeb8ca;font-size:12px}.menu-stats span{padding:7px 10px;border:1px solid var(--line);border-radius:99px;background:#111927}.squad-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:14px;text-align:left}.squad-player{padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#111927;color:#dce4f2;font-size:12px}.squad-player small{display:inline-block;min-width:27px;color:#75b9ff;margin-right:6px}.game-status{display:flex;justify-content:space-between;gap:12px;margin:10px 2px;color:#aab3c4;font-size:13px}.touch-controls{display:none;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 0;padding:9px;border:1px solid rgba(100,160,255,.16);border-radius:16px;background:rgba(9,14,24,.96);user-select:none;-webkit-user-select:none;position:relative;z-index:5}.touch-pad{display:grid;grid-template-columns:repeat(3,52px);grid-template-rows:repeat(2,48px);gap:5px}.touch-pad button,.touch-action{border:1px solid rgba(255,255,255,.15);border-radius:12px;background:#151b2a;color:#fff;font-size:19px;touch-action:none;user-select:none;-webkit-user-select:none}.touch-pad [data-key="up"]{grid-column:2}.touch-pad [data-key="left"]{grid-column:1;grid-row:2}.touch-pad [data-key="down"]{grid-column:2;grid-row:2}.touch-pad [data-key="right"]{grid-column:3;grid-row:2}.touch-actions{display:flex;gap:9px;flex-wrap:wrap;justify-content:flex-end;min-width:0}.touch-action{min-width:72px;height:58px;padding:0 10px;font-size:12px;font-weight:800}.touch-action[data-action="gas"]{background:#126b4a}.touch-action[data-action="brake"]{background:#8c303c}.touch-action[data-action="nitro"]{background:#1767bd}.touch-controls.driving-controls [data-key="up"],.touch-controls.driving-controls [data-key="down"]{visibility:hidden;pointer-events:none}.game-help{font-size:12px;color:#7f899b;margin:10px 2px 0}
     .touch-controls.driving-controls .touch-pad{display:flex;align-items:center;gap:8px}
     .touch-controls.driving-controls .touch-pad [data-key="up"],.touch-controls.driving-controls .touch-pad [data-key="down"]{display:none}
     .touch-controls.driving-controls .touch-pad button{width:56px;height:58px}
@@ -115,8 +115,6 @@
       <div class="game-canvas-wrap" id="gameCanvasWrap">
         <canvas class="game-canvas" id="gameCanvas" width="960" height="540" aria-label="Spielbereich"></canvas>
         <div class="drive-hud" id="driveHud" hidden aria-hidden="true"><div class="drive-hud-speed"><strong id="driveSpeed">0</strong><small>KM/H</small></div><div class="drive-hud-label" id="driveHudLabel">SPEED</div><div class="drive-hud-meter"><span id="driveSpeedMeter"></span></div></div>
-        <div class="empire-tools" id="empireTools" hidden><button id="openWorldMap">⌖ <span data-en="WORLD MAP" data-de="KARTE">KARTE</span></button><button class="empire-nearby" id="empireNearby" hidden type="button"></button></div>
-        <section class="world-map-panel" id="worldMapPanel" hidden><div class="world-map-head"><b data-en="WORLD MAP" data-de="KARTE">KARTE</b><button id="closeWorldMap" aria-label="Close map">✕</button></div><div class="world-map-road"><div class="map-route-line"></div><div class="map-point own" data-map-place="own"><i>🏢</i><span data-en="Your dealership" data-de="Dein Autohaus">Dein Autohaus</span></div><div class="map-point auction" data-map-place="auction"><i>🔨</i><span data-en="Auction hall" data-de="Auktionshalle">Auktionshalle</span></div><div class="map-point dealer" data-map-place="dealer"><i>🚘</i><span data-en="Car dealer" data-de="Autohaus">Autohaus</span></div><div class="map-point track" data-map-place="track"><i>🏁</i><span data-en="Race track" data-de="Rennstrecke">Rennstrecke</span></div></div><p id="mapDestinationText">Fahre zu einem Ort auf der Karte.</p></section>
         <section class="game-menu" id="gameMenu" hidden><div class="game-menu-card"><h2 id="gameMenuTitle"></h2><p id="gameMenuCopy"></p><div class="menu-stats" id="gameMenuStats"></div><div class="menu-grid" id="gameMenuActions"></div></div></section>
         <div class="game-message" id="gameMessage" hidden><div class="game-message-card"><h2 id="messageTitle"></h2><p id="messageBody"></p><button id="messageAction"></button></div></div>
       </div>
@@ -131,7 +129,7 @@
     </section>
   </main>
 
-  <footer id="footer"><a class="brand" href="#" onclick="showHome()"><span class="brand-mark"><span></span></span><span>NEXT <b>PLAY</b></span></a><p>© 2026 NEXT PLAY · VERSION 09</p></footer>
+  <footer id="footer"><a class="brand" href="#" onclick="showHome()"><span class="brand-mark"><span></span></span><span>NEXT <b>PLAY</b></span></a><p>© 2026 NEXT PLAY · VERSION 08</p></footer>
 
   <div class="modal" id="languageModal" hidden>
     <div class="dialog"><h2 data-i18n="chooseLanguage">Sprache auswählen</h2><p data-i18n="languageCopy">In welcher Sprache möchtest du spielen?</p><div class="language-options"><button class="language-option" data-lang="de"><span>🇩🇪</span>Deutsch</button><button class="language-option" data-lang="en"><span>🇬🇧</span>English</button></div><button class="modal-close" onclick="closeModal()" data-i18n="cancel">Abbrechen</button></div>
@@ -164,8 +162,8 @@
       de:{pause:"Pausiert",resume:"Weiter",gameOver:"Runde vorbei",won:"Geschafft!",start:"Weiter spielen",score:"Punkte",coins:"Münzen",distance:"Strecke",goal:"Tore",time:"Zeit",checkpoint:"Checkpoint",help:"Pfeile/WASD bewegen · Leertaste Aktion · P pausieren",collision:"Autsch! Fahr vorsichtiger.",goalText:"TOR! +10 Münzen",checkpointText:"Checkpoint gespeichert",buy:"Auto gekauft: +1 Garage",sell:"Auto verkauft: +60 Münzen",needCoins:"Du brauchst 120 Münzen für ein Auto.",raceWon:"Ziel erreicht! +100 Münzen"},
       en:{pause:"Paused",resume:"Resume",gameOver:"Run over",won:"Well done!",start:"Play again",score:"Score",coins:"Coins",distance:"Distance",goal:"Goals",time:"Time",checkpoint:"Checkpoint",help:"Arrows/WASD move · Space action · P pause",collision:"Crash! Watch the traffic.",goalText:"GOAL! +10 coins",checkpointText:"Checkpoint saved",buy:"Car bought: +1 garage",sell:"Car sold: +60 coins",needCoins:"You need 120 coins to buy a car.",raceWon:"Finish! +100 coins"}
     };
-    Object.assign(gameWords.de,{coins:"Credits",speed:"Geschwindigkeit",nitro:"Nitro",help:"Fahren: W/↑ Gas · S/↓ Bremse (kein Rückwärtsgang) · A/D oder ←/→ lenken · E interagieren · Leertaste Nitro. Fußball: WASD/Pfeile · E Pass · Leertaste Schuss · Q Spielerwechsel · P Pause.",shop:"Menü: Markt, Upgrades, Garage",collision:"Kollision! Tempo verloren.",goalText:"TOR!",raceWon:"Rennsieg! Credits gutgeschrieben",raceLost:"Rennen beendet",team:"Team",training:"Training",pass:"Pass",shoot:"Schuss",stage:"Klasse",upgrade:"Upgrade",market:"Automarkt",garage:"Autohaus",continue:"Weiterfahren",bought:"Fahrzeug gekauft",upgraded:"Upgrade installiert",notEnough:"Dafür fehlen Credits.",selected:"Ausgewählt",kickoff:"Anstoß"});
-    Object.assign(gameWords.en,{coins:"Credits",speed:"Speed",nitro:"Nitro",help:"Driving: W/↑ throttle · S/↓ brake (no reverse) · A/D or ←/→ steer · E interact · Space nitro. Football: WASD/arrows · E pass · Space shoot · Q switch player · P pause.",shop:"Menu: market, upgrades, garage",collision:"Collision! Speed reduced.",goalText:"GOAL!",raceWon:"Race won! Credits awarded",raceLost:"Race finished",team:"Team",training:"Training",pass:"Pass",shoot:"Shoot",stage:"Tier",upgrade:"Upgrade",market:"Car market",garage:"Dealership",continue:"Continue driving",bought:"Car purchased",upgraded:"Upgrade installed",notEnough:"Not enough credits.",selected:"Selected",kickoff:"Kick-off"});
+    Object.assign(gameWords.de,{coins:"Credits",speed:"Geschwindigkeit",nitro:"Nitro",help:"Fahren: W/↑ Gas · S/↓ Bremse · A/D oder ←/→ lenken · Leertaste Nitro. Fußball: WASD/Pfeile · E Pass · Leertaste Schuss · Q Spielerwechsel · P Pause.",shop:"Menü: Markt, Upgrades, Garage",collision:"Kollision! Tempo verloren.",goalText:"TOR!",raceWon:"Rennsieg! Credits gutgeschrieben",raceLost:"Rennen beendet",team:"Team",training:"Training",pass:"Pass",shoot:"Schuss",stage:"Klasse",upgrade:"Upgrade",market:"Automarkt",garage:"Autohaus",continue:"Weiterfahren",bought:"Fahrzeug gekauft",upgraded:"Upgrade installiert",notEnough:"Dafür fehlen Credits.",selected:"Ausgewählt",kickoff:"Anstoß"});
+    Object.assign(gameWords.en,{coins:"Credits",speed:"Speed",nitro:"Nitro",help:"Driving: W/↑ throttle · S/↓ brake · A/D or ←/→ steer · Space nitro. Football: WASD/arrows · E pass · Space shoot · Q switch player · P pause.",shop:"Menu: market, upgrades, garage",collision:"Collision! Speed reduced.",goalText:"GOAL!",raceWon:"Race won! Credits awarded",raceLost:"Race finished",team:"Team",training:"Training",pass:"Pass",shoot:"Shoot",stage:"Tier",upgrade:"Upgrade",market:"Car market",garage:"Dealership",continue:"Continue driving",bought:"Car purchased",upgraded:"Upgrade installed",notEnough:"Not enough credits.",selected:"Selected",kickoff:"Kick-off"});
     const gameStoreKey="nextPlayProgress";
     function readStored(key,fallback){try{return localStorage.getItem(key)??fallback}catch(error){console.warn("NEXT PLAY: local storage is unavailable.",error);return fallback}}
     function writeStored(key,value){try{localStorage.setItem(key,value);return true}catch(error){console.error("NEXT PLAY could not save local progress.",error);return false}}
@@ -417,13 +415,11 @@
       applyTranslations();
       if(!currentGame)return;
       startEngineAudio();
-      if(currentGame.id==="supercar-empire"){launchGame("empire");return}
       showGameMenu();
     }
 
     function showGameMenu(tab="home",notice=""){
-      if(currentGame?.id==="supercar-empire"&&gameState){gameState.paused=true;}
-      else{stopGameLoop();}
+      stopGameLoop();
       currentMenuTab=tab;currentMenuNotice=notice;
       document.querySelector("#gamePage .game-detail").hidden=true;
       document.getElementById("gameScreen").hidden=false;
@@ -465,11 +461,6 @@
         title.textContent=en?"My garage":"Meine Garage";
         const selected=carModels[progress.selectedCar]||carModels.starter,saleValue=dealerTradeIn(selected);
         actions.innerHTML=progress.carInventory.map(carId=>{const car=carModels[carId];return button(`select-car:${carId}`,`${progress.selectedCar===carId?"✓ ":""}${car.name}`,`${car.type[lang]} · ${car.topSpeed} km/h · ${en?"grip":"Grip"} ${car.grip.toFixed(2)}`)}).join("")+(progress.selectedCar!=="starter"?button("sell-car",`${en?"Sell":"Verkaufen"} ${selected.name} · ${saleValue}`,en?`Trade-in · ${Math.round((saleValue/selected.price)*100)}% value`:`Inzahlungnahme · ${Math.round((saleValue/selected.price)*100)}% des Werts`):"")+button("market",en?"Buy another car":"Weiteres Auto kaufen")+button("home",en?"Back to menu":"Zurück zum Menü");
-      }else if(id==="supercar-empire"&&tab==="auction"){
-        title.textContent=en?"Auction hall":"Auktionshalle";
-        const offers=Object.entries(carModels).filter(([carId])=>carId!=="starter"&&!progress.carInventory.includes(carId));
-        actions.innerHTML=offers.map(([carId,car])=>{const price=Math.round(dealerPrice(car)*.88),locked=(progress.dealershipLevel||1)<car.dealerLevel;return button(`buy-auction:${carId}`,`${en?"Bid on":"Ersteigern"} ${car.name} · ${price}`,locked?(en?`Requires dealership level ${car.dealerLevel}`:`Benötigt Autohaus-Stufe ${car.dealerLevel}`):`${car.type[lang]} · ${car.topSpeed} km/h · ${en?"auction offer":"Auktionsangebot"}`,locked)}).join("")||`<p>${en?"No new auction cars available right now.":"Aktuell sind keine neuen Auktionsautos verfügbar."}</p>`;
-        actions.innerHTML+=button("continue-world",en?"Back to the road":"Zurück zur Straße");
       }else if(id==="racing-simulator"&&tab==="upgrade"){
         title.textContent=en?"Driver garage":"Fahrergarage";
         actions.innerHTML=button("upgrade-race",`${en?"Upgrade engine & tires":"Motor & Reifen verbessern"} · ${(progress.racingLevel||1)*250}`,en?"Improves acceleration and cornering":"Verbessert Beschleunigung und Kurvenhaftung")+button("start-race",en?"Start championship race":"Meisterschaftsrennen starten")+button("home",en?"Back to menu":"Zurück zum Menü");
@@ -484,7 +475,7 @@
       }else if(id==="racing-simulator"){
         actions.innerHTML=button("start-race",en?"Start race":"Rennen starten",en?`Driver tier ${level} · win credits`:`Fahrerstufe ${level} · Siege bringen Credits`)+button("upgrade",en?"Garage & upgrades":"Garage & Upgrades")+button("back-detail",en?"Game details":"Spielbeschreibung");
       }else{
-        actions.innerHTML=button("continue-world",en?"Return to the road":"Zurück zur Straße",en?"Continue exploring the open world":"Erkunde die offene Spielwelt weiter")+button("garage",en?"My garage":"Meine Garage")+button("market",en?"Car market":"Automarkt");
+        actions.innerHTML=button("start-drive",en?"Free drive":"Freie Fahrt",en?"Chase camera · speedometer · traffic":"Heckkamera · Tacho · Verkehr")+button("start-race",en?"Enter a race":"Rennen fahren",en?"Win credits to fund your business":"Gewinne Credits für dein Autohaus")+button("market",en?"Dealership & car market":"Autohaus & Automarkt")+button("back-detail",en?"Game details":"Spielbeschreibung");
       }
     }
 
@@ -495,8 +486,6 @@
     function handleMenuAction(action){
       const en=lang==="en";
       if(action==="back-detail"){showGameDetails();return}
-      if(action==="continue-world"){document.getElementById("gameMenu").hidden=true;if(gameState){gameState.paused=false;gameState.last=performance.now()}return}
-      if(action==="start-world-race"){document.getElementById("gameMenu").hidden=true;if(gameState){gameState.mode="race";gameState.finished=false;gameState.finishDistance=gameState.distance+520;gameState.raceStartDistance=gameState.distance;gameState.paused=false;gameState.last=performance.now();gameStatus(lang==="de"?"Rennen gestartet!":"Race started!",lang==="de"?"Erreiche das Ziel und verdiene Credits.":"Reach the finish and earn credits.")}return}
       if(action==="home"){renderGameMenu("home");return}
       if(action==="market"||action==="teams"||action==="upgrade"||action==="garage"||action==="squad"){renderGameMenu(action==="upgrade"?"upgrade":action);return}
       if(action.startsWith("team:")){progress.footballTeam=action.slice(5);saveProgress();renderGameMenu("teams",menuNotice("selected"));return}
@@ -504,14 +493,6 @@
         const carId=action.slice(11);
         if(!progress.carInventory.includes(carId))return;
         progress.selectedCar=carId;saveProgress();renderGameMenu("garage",menuNotice("selected"));return;
-      }
-      if(action.startsWith("buy-auction:")){
-        const carId=action.slice(12),car=carModels[carId];
-        if(!car||progress.carInventory.includes(carId))return;
-        if((progress.dealershipLevel||1)<car.dealerLevel){renderGameMenu("auction",en?`Requires dealership level ${car.dealerLevel}.`:`Benötigt Autohaus-Stufe ${car.dealerLevel}.`);return}
-        const price=Math.round(dealerPrice(car)*.88);
-        if(progress.coins<price){renderGameMenu("auction",menuNotice("notEnough"));return}
-        progress.coins-=price;progress.ownedCars=(progress.ownedCars||1)+1;progress.carInventory.push(carId);progress.selectedCar=carId;saveProgress();renderGameMenu("auction",menuNotice("bought"));return;
       }
       if(action.startsWith("buy-car:")){
         const carId=action.slice(8),car=carModels[carId];
@@ -558,12 +539,10 @@
       stopGameLoop();
       const canvas=document.getElementById("gameCanvas"),renderer=create3DRenderer(canvas);
       if(!renderer){showGameMenu("home",lang==="de"?"3D-Grafik konnte nicht gestartet werden. Bitte aktualisiere deinen Browser.":"Could not start 3D graphics. Please update your browser.");return}
-      gameState={id:currentGame.id,renderer,canvas,mode,paused:false,last:0,time:0,distance:0,score:0,coins:progress.coins||0,x:0,z:0,speed:0,objects:[],goals:0,matchTime:180,flash:0,nearLocation:null,destination:"own"};
+      gameState={id:currentGame.id,renderer,canvas,mode,paused:false,last:0,time:0,distance:0,score:0,coins:progress.coins||0,x:0,z:0,speed:0,objects:[],goals:0,matchTime:180,flash:0};
       document.getElementById("playingTitle").textContent=currentGame.title;
       document.getElementById("gameMenu").hidden=true;
       document.getElementById("gameMessage").hidden=true;
-      document.getElementById("empireTools").hidden=currentGame.id!=="supercar-empire";
-      document.getElementById("worldMapPanel").hidden=true;
       document.getElementById("gameScreen").hidden=false;
       document.querySelector("#gamePage .game-detail").hidden=true;
       document.getElementById("pauseGame").innerHTML=`Ⅱ <span>${word("pause")}</span>`;
@@ -603,7 +582,6 @@
       const help=document.getElementById("gameHelp");
       if(help)help.textContent=word("help");
       updateSoundButton();
-      document.getElementById("empireTools").hidden=!(gameState&&gameState.id==="supercar-empire");
       if(gameState)updateGameStatus();
     }
     function pauseGame(){
@@ -621,11 +599,7 @@
         s.finishDistance=s.id==="supercar-empire"?700:1200+(s.racingTier-1)*180;
         for(let i=0;i<5;i++)s.objects.push({x:[-3,0,3][Math.floor(Math.random()*3)],z:65+i*90,color:["#f2a04b","#9a8dff","#6ed1b0"][i%3],type:s.id==="racing-simulator"?"rival":"traffic",speedKph:175+i*9+(s.id==="racing-simulator"?(s.racingTier-1)*12:0)});
       }
-      if(s.id==="supercar-empire"){
-        s.carLevel=progress.carLevel||1;s.dealershipLevel=progress.dealershipLevel||1;s.mode="empire";s.speed=0;s.distance=0;s.objects=[];
-        s.locations=[{id:"own",name:{de:"Dein Autohaus",en:"Your dealership"},distance:0,side:-1},{id:"auction",name:{de:"Auktionshalle",en:"Auction hall"},distance:280,side:1},{id:"dealer",name:{de:"Gebrauchtwagen-Autohaus",en:"Used car dealer"},distance:560,side:-1},{id:"track",name:{de:"Rennstrecke",en:"Race track"},distance:850,side:1}];
-        s.destination="own";
-      }
+      if(s.id==="supercar-empire"){s.carLevel=progress.carLevel||1;s.dealershipLevel=progress.dealershipLevel||1}
       if(s.id==="racing-simulator"){s.racingLevel=1+Math.floor((progress.racingWins||0)/2)}
       if(s.id==="football-stars"){
         const formation=[[-22,25],[-14,31],[-7,34],[7,34],[14,31],[0,20],[-16,11],[16,11],[-8,-2],[8,-2],[0,42]];
@@ -676,23 +650,6 @@
       const steeringRate=Math.max(.65,3.8-s.speed/115)*car.grip;
       s.x=Math.max(-4.35,Math.min(4.35,s.x+steering*steeringRate*dt));
       s.steer+=(steering-s.steer)*(1-Math.exp(-dt*9));
-      if(empire&&tap("e")&&s.nearLocation){
-        const place=s.nearLocation;
-        s.paused=true;
-        document.getElementById("gameMenu").hidden=false;
-        if(place.id==="own")renderGameMenu("home",lang==="de"?"Willkommen in deinem Autohaus. Baue dein Geschäft aus und verwalte deine Fahrzeuge.":"Welcome to your dealership. Expand your business and manage your cars.");
-        else if(place.id==="auction")renderGameMenu("auction");
-        else if(place.id==="dealer")renderGameMenu("market");
-        else if(place.id==="track"){
-          currentMenuTab="track";
-          document.getElementById("gameMenuTitle").textContent=lang==="de"?"Rennstrecke":"Race track";
-          document.getElementById("gameMenuCopy").textContent=lang==="de"?"Starte ein Rennen und verdiene Credits für dein Autohaus.":"Enter a race and earn credits for your dealership.";
-          document.getElementById("gameMenuStats").innerHTML=`<span>${word("coins")}: ${progress.coins}</span>`;
-          document.getElementById("gameMenuActions").innerHTML=`<button class="menu-action" data-menu-action="start-world-race"><b>${lang==="de"?"Rennen starten":"Start race"}</b><br><small>${lang==="de"?"520 m bis zum Ziel · Credits gewinnen":"520 m to finish · earn credits"}</small></button><button class="menu-action" data-menu-action="continue-world"><b>${lang==="de"?"Weiterfahren":"Continue driving"}</b></button>`;
-          document.getElementById("gameMenu").hidden=false;
-        }
-        return;
-      }
       if(tap("space")&&s.nitro>=25&&!s.boostLock){s.speed=Math.min(maxSpeed+38,s.speed+48);s.boostTime=1.35;s.boostLock=.45;s.nitro-=25;playGameTone(560,.2)}
       s.boostLock=Math.max(0,(s.boostLock||0)-dt);
       s.nitro=Math.min(100,s.nitro+dt*(s.mode==="drive"?7:3));
@@ -704,14 +661,7 @@
       if(s.overtakes>overtakesBefore)s.nitro=Math.min(100,s.nitro+(s.overtakes-overtakesBefore)*16);
       s.objects=s.objects.filter(o=>o.z>-12);
       s.objects.forEach(o=>{if(o.type==="rival"&&o.z>480){s.rivalPasses=(s.rivalPasses||0)+1;o.z=250+Math.random()*180;o.x=[-3,0,3][Math.floor(Math.random()*3)]}});
-      if(!empire&&s.objects.length<7&&Math.random()<dt*.55)s.objects.push({x:[-3,0,3][Math.floor(Math.random()*3)],z:230+Math.random()*220,color:["#e3a34f","#aa87e8","#54bd9d"][Math.floor(Math.random()*3)],type:"rival",speedKph:185+Math.random()*60});
-      if(empire){
-        const locations=s.locations||[];
-        const near=locations.find(place=>Math.abs(place.distance-s.distance)<27);
-        s.nearLocation=near||null;
-        const nearby=document.getElementById("empireNearby");
-        if(nearby){nearby.hidden=!near;nearby.textContent=near?(lang==="de"?`ANTIPPEN · ${near.name.de} öffnen`:`TAP · Open ${near.name.en}`): (lang==="de"?"Fahre zu einem Ort auf der Karte":"Drive to a location on the map");}
-      }
+      if(s.objects.length<7&&Math.random()<dt*.55)s.objects.push({x:[-3,0,3][Math.floor(Math.random()*3)],z:230+Math.random()*220,color:["#e3a34f","#aa87e8","#54bd9d"][Math.floor(Math.random()*3)],type:empire?"traffic":"rival",speedKph:185+Math.random()*60});
       const crash=s.objects.find(o=>Math.abs(o.z)<4.2&&Math.abs(o.x-s.x)<1.55);
       if(crash&&!s.crashLock){s.speed*=.42;s.crashLock=1.5;s.flash=.3;playGameTone(115,.28)}
       s.crashLock=Math.max(0,(s.crashLock||0)-dt);
@@ -800,9 +750,8 @@
         document.getElementById("driveSpeedMeter").style.width=`${Math.min(100,s.speed/maximum*100)}%`;
       }
       if(s.id==="supercar-empire"){
-        const mode=s.mode==="race"?(lang==="de"?"Rennen":"Race"):(lang==="de"?"Offene Welt":"Open world");
-        const next=(s.locations||[]).filter(place=>place.distance>s.distance+12).sort((a,b)=>a.distance-b.distance)[0];
-        gameStatus(`${word("speed")}: ${Math.round(s.speed)} km/h · ${mode}`,`${next?(lang==="de"?`Nächstes Ziel: ${next.name.de} · ${Math.max(0,Math.round(next.distance-s.distance))} m`:`Next: ${next.name.en} · ${Math.max(0,Math.round(next.distance-s.distance))} m`):""} · ${word("coins")}: ${progress.coins}`);
+        const mode=s.mode==="race"?(lang==="de"?"Rennveranstaltung":"Race event"):(lang==="de"?"Freie Fahrt":"Free drive");
+        gameStatus(`${word("speed")}: ${Math.round(s.speed)} km/h · ${word("distance")}: ${Math.floor(s.distance)} m`,`${word("nitro")}: ${Math.round(s.nitro)}% · ${mode} · ${word("coins")}: ${progress.coins}`);
       }else if(s.id==="racing-simulator"){
         gameStatus(`${word("speed")}: ${Math.round(s.speed)} km/h · ${word("distance")}: ${Math.floor(s.distance)}/${s.finishDistance} m`,`${word("stage")}: ${s.racingTier} · ${lang==="de"?"Überholmanöver":"Overtakes"}: ${s.overtakes||0} · ${word("nitro")}: ${Math.round(s.nitro)}% · ${word("coins")}: ${progress.coins}`);
       }else{
@@ -836,14 +785,14 @@
       for(const wx of [-1,1])for(const wz of [-1,1])renderer.cube(x+wx*wheelWidth,.32,z+wz*wheelLength,suv?0.42:0.36,0.62,formula?0.7:suv?0.82:0.7,rgb("#12151a"),yaw);
     }
     function renderDriving3D(s){
-      const r=s.renderer,center=curveCenter(s.distance),carX=s.x,formula=s.id==="racing-simulator",empire=s.id==="supercar-empire";
+      const r=s.renderer,center=curveCenter(s.distance),carX=s.x,formula=s.id==="racing-simulator";
       const cameraX=s.x*.28;
       r.begin([cameraX,3.35,8.5],[cameraX*.55,.55,-10],[.38,.62,.82]);
       r.cube(0,-1.35,-300,520,.8,760,rgb("#345b42"));
       // Draw the road in coordinates relative to the current center line.
       // This keeps the tarmac aligned with the car through every bend.
       for(let i=40;i>=0;i--){
-        const d=i*15+(s.distance%15),z=-d-8,c=empire?0:curveCenter(s.distance+d)-center;
+        const d=i*15+(s.distance%15),z=-d-8,c=curveCenter(s.distance+d)-center;
         r.cube(c,-.74,z,12.2,.18,15,rgb(i%2?"#343940":"#30353b"));
         r.cube(c-5.95,-.62,z,.13,.08,15,rgb("#f2eee0"));
         r.cube(c+5.95,-.62,z,.13,.08,15,rgb("#f2eee0"));
@@ -875,35 +824,8 @@
           for(const post of [-5.8,5.8])r.cube(c+post,2.7,z-6,.18,5,.2,rgb("#d9e0e8"));
         }
       }
-      if(empire){
-        const places=s.locations||[];
-        places.forEach(place=>{
-          const rel=place.distance-s.distance;
-          if(rel<-95||rel>470)return;
-          const side=place.side,x=side*18,z=-rel-8;
-          // Parking lot and a simple, readable 3D building for each destination.
-          r.cube(x,-.64,z,23,.12,29,rgb("#555d65"));
-          r.cube(x,-.48,z+13,23,.08,2,rgb("#f4e7b5"));
-          const base=place.id==="track"?"#68798e":place.id==="auction"?"#5b6578":place.id==="dealer"?"#566d79":"#4e6478";
-          r.cube(x,2.1,z,15.5,4.2,12,rgb(base));
-          r.cube(x,4.35,z,16.2,.35,12.6,rgb("#202b3a"));
-          for(let w=-5;w<=5;w+=3.3)r.cube(x+w,2.25,z-6.12,2.4,2.1,.12,rgb("#9bd8f2"));
-          r.cube(x,5.25,z-6.45,12,.62,.35,rgb(place.id==="track"?"#d83d46":"#1684ff"));
-          if(place.id==="track"){
-            r.cube(x,5.9,z-6.7,7,.2,.3,rgb("#f4f4f4"));
-            r.cube(x-7,1,z+9,1.2,2,.8,rgb("#e94d4d"));r.cube(x+7,1,z+9,1.2,2,.8,rgb("#e94d4d"));
-          }else if(place.id==="auction"){
-            r.cube(x,4.8,z,17,.22,13,rgb("#d5a74e"));
-          }
-        });
-        // A few roadside trees make the drive feel less like a closed test lane.
-        for(let i=0;i<18;i++){
-          const d=i*27+18-(s.distance%27),z=-d-8;
-          for(const side of [-1,1]){const tx=side*(13+(i%3)*2);r.cube(tx,.65,z,.5,1.5,.5,rgb("#70523b"));r.cube(tx,2.15,z,2.1,2.5,2.1,rgb("#397b4c"));}
-        }
-      }
       s.objects.forEach(o=>{
-        const x=(empire?0:curveCenter(s.distance+o.z)-center)+o.x;
+        const x=curveCenter(s.distance+o.z)-center+o.x;
         drawVehicle3D(r,x,-o.z,o.color,formula);
       });
       const selectedCar=carModels[progress.selectedCar]||carModels.starter;
@@ -990,15 +912,6 @@
       if(soundEnabled)startEngineAudio();
       else updateEngineAudio();
     });
-    document.getElementById("empireNearby").addEventListener("click",()=>{if(gameState&&gameState.nearLocation)addGameKey("e");});
-    document.getElementById("openWorldMap").addEventListener("click",()=>{document.getElementById("worldMapPanel").hidden=false;});
-    document.getElementById("closeWorldMap").addEventListener("click",()=>{document.getElementById("worldMapPanel").hidden=true;});
-    document.querySelectorAll("[data-map-place]").forEach(point=>point.addEventListener("click",()=>{
-      if(!gameState||gameState.id!=="supercar-empire")return;
-      const place=gameState.locations.find(item=>item.id===point.dataset.mapPlace);if(!place)return;
-      gameState.destination=place.id;
-      document.getElementById("mapDestinationText").textContent=lang==="de"?`Ziel: ${place.name.de} · ${Math.abs(Math.round(place.distance-gameState.distance))} m entfernt. Fahre selbst dorthin.`:`Destination: ${place.name.en} · ${Math.abs(Math.round(place.distance-gameState.distance))} m away. Drive there yourself.`;
-    }));
     document.getElementById("restartGame").addEventListener("click",restartGame);
     document.getElementById("exitGame").addEventListener("click",showGameDetails);
     document.getElementById("menuGame").addEventListener("click",()=>showGameMenu());
